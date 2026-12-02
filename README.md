@@ -63,9 +63,6 @@ The curve shows that soft tyres wear faster than hard tyres. The soft line stops
 
 ![Residuals by tyre age](residuals.png)
 
-
-✍️ **Residuals.** The spread is wider for young tyres (traffic after pit stops and early in the race).
-
 **Confounding** The model says a fresh soft is only 0.04 s faster than a fresh hard, but the real gap is bigger. Most soft laps happened at the start of the race, when cars are heavy with fuel and stuck in traffic. The model can't tell the tyre apart from those conditions, so it basically blames the softs for some of that slowness.
 
 **No fully worn-out tyres in the data** Teams pit before the tyres wear out completely. So the data has no laps on worn-out tyres, and the model can't learn about something it never sees.
